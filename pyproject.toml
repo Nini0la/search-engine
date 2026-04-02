@@ -8,3 +8,4 @@ dependencies = []
 
 [project.scripts]
 search-engine = "main:main"
+search-engine-ui = "ui:main"

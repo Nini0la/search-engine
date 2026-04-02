@@ -30,6 +30,21 @@ python main.py explain "inverted index search" --doc-id D1
 python main.py compare "inverted index search"
 ```
 
+## Web UI
+
+```bash
+python ui.py
+```
+
+Then open `http://127.0.0.1:8000`.
+
+The UI supports:
+
+- `search` mode
+- `explain` mode
+- `compare` mode
+- parameter controls (`top_k`, `k1`, `b`, stopword toggle, stemming toggle)
+
 ## Experiment Knobs
 
 Search and explain commands support:
@@ -54,3 +69,9 @@ python main.py search "search index" --b 1.0
 2. Run `explain` on top docs to inspect per-term contributions (`idf`, `tf_weight`, `term_score`).
 3. Change one knob at a time (`--keep-stopwords`, `--no-stem`, `--b`) to isolate effects.
 4. Use a rare token (for example, `Meissner`) to see how high IDF dominates ranking.
+
+## Tests
+
+```bash
+pytest -q
+```
