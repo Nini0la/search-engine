@@ -1,0 +1,12 @@
+{"id":"D1","title":"Inverted Index","text":"In information retrieval, an inverted index maps each term to a postings list of documents. Search engines use an inverted index for fast keyword lookup and full text queries."}
+{"id":"D2","title":"Okapi BM25","text":"Okapi BM25 is a ranking function used by search engines. BM25 combines term frequency, inverse document frequency, and document length normalization to score documents for relevance."}
+{"id":"D3","title":"Stop Words","text":"Stop words are very common words such as the, of, and to. Removing stop words can reduce index size and often removes noisy terms from search queries."}
+{"id":"D4","title":"Stemming","text":"Stemming reduces related words to a shared base form. Connect, connected, and connecting may map to a common stem in a retrieval system."}
+{"id":"D5","title":"Python (Programming Language)","text":"Python is a programming language created by Guido van Rossum. Python emphasizes readability, batteries included libraries, and developer productivity."}
+{"id":"D6","title":"Monty Python","text":"Monty Python was a British surreal comedy group. The sketch show Monty Python's Flying Circus influenced comedy writing and performance."}
+{"id":"D7","title":"Superconductivity","text":"The Meissner effect is a defining property of superconductors. In a superconducting material, magnetic flux is expelled below the critical temperature."}
+{"id":"D8","title":"Blue Whale","text":"Blue whales are marine mammals and the largest animals known to have lived on Earth."}
+{"id":"D9","title":"Web Search Engine","text":"A web search engine crawls pages, parses links, stores metadata, and builds indexes. Ranking pipelines combine textual relevance, freshness, language modeling, and quality systems. Production systems add deduplication, spam filtering, query understanding, caching, and distributed serving. This long document mentions search and index once while discussing many other operational details across architecture, reliability, and traffic growth."}
+{"id":"D10","title":"Tiny Search Note","text":"Search index ranking."}
+{"id":"D11","title":"Lagos","text":"Lagos is the largest city in Nigeria and one of the largest urban economies in Africa."}
+{"id":"D12","title":"Wikipedia Dump","text":"Wikipedia dumps provide XML snapshots of article content. A mini subset is often extracted for experiments in parsing, indexing, and search relevance evaluation."}

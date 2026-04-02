@@ -1,0 +1,10 @@
+[project]
+name = "search-engine"
+version = "0.1.0"
+description = "Mini inverted-index search engine with BM25 experiments"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+search-engine = "main:main"
